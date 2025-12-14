@@ -1,0 +1,130 @@
+/* src/styles/modules/_sidebar.css */
+
+.dashboard-sidebar {
+  width: var(--sidebar-width);
+  background-color: var(--bg-sidebar);
+  padding: 24px 12px;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  height: 100vh; 
+  position: fixed; 
+  left: 0;
+  top: 0;
+  z-index: 1000;
+  
+  box-shadow: 2px 0 10px rgba(0,0,0,0.05);
+  border-right: none; 
+  
+  justify-content: space-between; 
+}
+
+.sidebar-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  margin-bottom: 24px; 
+  width: 100%; 
+}
+
+.sidebar-title {
+  font-size: 0.95rem; 
+  font-weight: 900; 
+  color: var(--primary); 
+  margin-top: 8px;
+  letter-spacing: 0.5px; 
+  text-transform: uppercase;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.sidebar-header img {
+  width: 60px; 
+  height: auto;
+}
+
+.sidebar-footer {
+  border-top: 1px solid #f3f4f6;
+  padding-top: 16px;
+  text-align: center; 
+  width: 100%; 
+}
+
+.logout-button {
+  width: 100%;
+  background-color: #fff1f1; 
+  color: #ef4444;
+  border: none;
+  border-radius: var(--radius-md);
+  padding: 8px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+
+/* Side bar navigation bar */
+/* src/styles/modules/_sidebar-nav.css */
+
+.sidebar-nav-container {
+  width: 100%; 
+  padding-top: 20px;
+}
+
+.main-nav-menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+}
+
+.main-nav-menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+}
+
+.nav-item {
+  width: 100%;
+  margin-bottom: 8px;
+  padding: 0 4px; 
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  padding: 10px 0; 
+  text-align: center;
+  color: var(--text-main);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.85rem;
+  border-radius: var(--radius-md);
+  transition: background-color 0.2s, color 0.2s;
+  justify-content: flex-start;
+}
+
+.nav-item .nav-link:hover, 
+.nav-item.active .nav-link:hover { 
+    background-color: #e1e1e1; 
+    color: rgb(0, 0, 0); 
+    cursor: pointer;
+}
+
+.nav-item.active .nav-link {
+    background-color: e1e1e1; 
+    color: var(--color-primary-dark); 
+    font-weight: 700;
+}
+
+.status-dot {
+    display: inline-block;
+    width: 8px; 
+    height: 8px;
+    border-radius: 50%;
+    margin-right: 12px; 
+    flex-shrink: 0; 
+}

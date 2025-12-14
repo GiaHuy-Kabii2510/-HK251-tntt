@@ -1,0 +1,123 @@
+/* --- DATA CARD STYLE --- */
+.data-card {
+    background-color: var(--bg-widget);
+    border-radius: var(--radius-lg); 
+    padding: 24px; 
+    box-shadow: var(--shadow-soft); 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer; 
+    display: flex;
+    flex-direction: column;
+}
+
+.data-card:hover {
+    transform: translateY(-3px); 
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1); 
+}
+
+.card-title {
+    font-weight: 800; 
+    font-size: 1.2rem; 
+    margin: 0 0 4px 0;
+}
+
+.card-data-row {
+    display: flex;
+    justify-content: space-between; 
+    align-items: flex-start; 
+    width: 100%;
+}
+
+.card-value-group {
+    display: flex;
+    align-items: center; 
+    gap: 8px; 
+    flex-direction: row-reverse;
+    font-size: 2.2rem; 
+    font-weight: 900;
+    margin-top: -10px; 
+}
+
+.card-title-group {
+    display: flex;
+    flex-direction: column;
+}
+.relay-controls-panel {
+    background-color: #ffffff;
+    border-radius: var(--radius-lg); 
+    padding: 24px;
+    box-shadow: var(--shadow-soft); 
+    height: fit-content;
+}
+.relay-toggle-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+}
+
+.toggle-switch-container {
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 26px;
+    cursor: pointer;
+}
+
+.toggle-input {
+    opacity: 0; width: 0; height: 0;
+    position: absolute;
+}
+
+.toggle-slider {
+    position: absolute;
+    inset: 0;
+    background-color: #e5e7eb;
+    transition: 0.3s;
+    border-radius: 34px;
+}
+
+.toggle-slider:before {
+    position: absolute;
+    content: "";
+    height: 20px; width: 20px;
+    left: 3px; bottom: 3px;
+    background-color: white;
+    transition: 0.3s;
+    border-radius: 50%;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.toggle-input:checked + .toggle-slider {
+    background-color: var(--primary);
+}
+
+.toggle-input:checked + .toggle-slider:before {
+    transform: translateX(24px);
+}
+
+
+.relay-name {
+    font-weight: 700; 
+    color: var(--text-main);
+}
+
+.relay-toggle-control-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.toggle-status {
+    font-size: 0.7rem; 
+    font-weight: 800;
+    transition: color 0.2s;
+}
+
+.toggle-status.status-on {
+    color: var(--primary); 
+}
+
+.toggle-status.status-off {
+    color: #9ca3af; 
+}

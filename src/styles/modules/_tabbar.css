@@ -1,0 +1,45 @@
+
+.header-tab-bar {
+    display: inline-flex; /* Quan trọng: Đảm bảo container chỉ rộng bằng nội dung */
+    /* Loại bỏ border-bottom cũ */
+    border-bottom: none; 
+    padding: 6px; /* Padding xung quanh các nút bên trong thanh bar */
+    border-radius: 12px; /* Bo góc nhẹ cho container */
+    background-color: #f2f2f2; /* Màu nền nhẹ cho thanh bar (hoặc màu xám nhạt khác) */
+    gap: 4px; /* Khoảng cách nhỏ giữa các nút */
+    margin-top: 20px;
+    margin-bottom: 24px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.tab-button {
+    background: transparent;
+    border: none;
+    padding: 8px 16px; 
+    font-size: 0.9rem; /* Kích thước chữ vừa phải */
+    font-weight: 700;
+    color: var(--text-main); /* Màu chữ mặc định (đen/xám) */
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s, box-shadow 0.2s;
+    border-radius: 8px; /* Bo góc cho từng nút */
+    
+    /* Đảm bảo nút không bị dịch chuyển */
+    position: static; 
+}
+
+.tab-button:hover:not(.active) {
+    background-color: #e1e1e1; 
+}
+
+.tab-button.active {
+    background-color: #e1e1e1; 
+    color: #000000; 
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    
+    border-bottom: none; 
+    margin-bottom: 0; 
+}
+
+.tab-content-container {
+    padding-top: 16px; 
+}

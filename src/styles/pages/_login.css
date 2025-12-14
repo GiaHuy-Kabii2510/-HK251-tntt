@@ -1,0 +1,69 @@
+/* src/styles/pages/_login.css */
+
+
+.login-page {
+    min-height: 100vh;
+    position: relative; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.login-page::before {
+    content: '';
+    position: fixed; 
+    inset: 0;
+    z-index: -1; 
+    background-image: url('/bk-bg.png');
+    background-size: cover;
+    background-position: center;
+    filter: blur(4px) brightness(90%);
+}
+
+
+.glass-card {
+  border-radius: 12px;
+  background: var(--color-blue-card);
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.36);
+  transition: box-shadow 0.3s ease-in-out, background 0.3s ease;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+.glass-card:hover {
+  background: rgba(220, 236, 252, 0.7); 
+  box-shadow: 0 16px 48px 0 rgba(0, 0, 0, 0.45), 
+        0 0 15px 0 rgba(255, 255, 255, 0.6); 
+}
+
+.auth-card-container {
+  position: relative; 
+}
+
+.login-button {
+  display: block; 
+  width: 60%; 
+  margin: 20px auto 0 auto; 
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  
+  font-size: 16px;
+  font-weight: 600;
+  color: rgb(0, 0, 0);
+  
+  background-color: #ffffff;
+  transition: background-color 0.2s, transform 0.1s, box-shadow 0.1s;
+}
+
+.login-button:hover {
+  background-color: #aaaaaa;
+}
+
+.login-button:active {
+  background-color: #ffffff; 
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+  transform: translateY(1px); 
+}

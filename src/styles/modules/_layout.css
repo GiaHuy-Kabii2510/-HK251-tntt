@@ -1,0 +1,35 @@
+/* src/styles/modules/_layout.css */
+
+.dashboard-layout-container {
+  display: flex;
+  flex: 1;
+  min-height: 100vh;
+  background-color: var(--bg-app);
+}
+
+.dashboard-main-content {
+  margin-left: var(--sidebar-width); 
+  padding: 32px; 
+  flex: 1;
+  background-color: transparent; 
+}
+
+/* Layout Grid for Widgets */
+.sensor-and-relay-row {
+  margin-top: 24px;
+  display: grid;
+  grid-template-columns: 450px 300px; 
+  gap: 20px; 
+}
+
+.sensor-data-column {
+  display: flex;
+  flex-direction: column;
+  gap: 16px; 
+}
+
+.tab-content-container {
+    padding-top: 16px; 
+}
+
+

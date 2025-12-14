@@ -1,0 +1,16 @@
+:root {
+ --color-text-dark: #333;
+ --glass-border: rgba(0, 0, 0, 0.1);
+ --color-blue-card: rgba(220, 236, 252, 0.5); 
+ 
+ --sidebar-width: 160px; 
+ --bg-app: #f4f6f9; 
+ --bg-sidebar: #FFFFFF; 
+ --primary: #000000;
+ --text-main: #111827; 
+ --text-muted: #6b7280; 
+ --radius-lg: 20px; 
+ --radius-md: 12px;
+ --bg-widget: #f0f8ff;
+ --shadow-soft: 0 4px 15px rgba(0, 0, 0, 0.05); 
+}

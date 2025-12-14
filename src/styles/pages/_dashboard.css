@@ -1,0 +1,18 @@
+/* src/styles/pages/_dashboard.css (File Index MỚI) */
+
+@import '../modules/_layout.css';
+@import '../modules/_sidebar.css';
+@import '../modules/_tabbar.css';
+@import '../modules/_widgets.css';
+
+
+.dashboard-header h1 {
+  font-size: 1.8rem;
+  font-weight: 900; 
+  margin: 0;
+  color: var(--text-main); 
+}
+
+.dashboard-header p {
+  color: var(--text-muted); 
+}
