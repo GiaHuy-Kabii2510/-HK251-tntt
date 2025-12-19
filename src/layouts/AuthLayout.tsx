@@ -1,5 +1,5 @@
 // src/layouts/AuthLayout.tsx
-import React, { ReactNode } from 'react';
+import React, {type ReactNode } from 'react';
 import '../styles/pages/_login.css'; 
 
 interface AuthLayoutProps {
